@@ -1,0 +1,1 @@
+Record questions/thoughts you have as you work through the reading and exercises in Gelman & Hill.
