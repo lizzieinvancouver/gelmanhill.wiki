@@ -3,6 +3,7 @@
 1) Why is chisq dsitrbution used for simulating variance, and Beta is drawn from multivariate normal distribution? pg 143
 
 2) When is all the simulation "worth it" or necessary, vs. using the original model that you fit (i.e. pred function?
+3) Exercise 3: propagation of uncertainty (page 152). We were unsure how to properly simulate the data given the mean and SE (as opposed to the SD). 
 
 ##Chapter 8
 
