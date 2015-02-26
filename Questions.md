@@ -9,7 +9,7 @@
 
 ##Questions for Andrew
 1) "Fixed effects can be viewed as a special case of random effects, in which the higher-level variance...is set to 0 or infinity." When/why would you set the variance to infinity (vs. 0)? (Ch 1, page 3)
-
+He prefers the term: "
 2) Why is chisq distribution used for simulating variance, and Beta is drawn from multivariate normal distribution? pg 143
 
 3) When is all the simulation "worth it" or necessary, vs. using the original model that you fit? (Ch. 7) (this is discussed a bit more in chapter 9 with prediction vs. causal inference)
