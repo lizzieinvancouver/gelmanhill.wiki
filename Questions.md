@@ -10,7 +10,13 @@
 
 5. How would means for the gamma and delta variables be modeled differently in this (crossed?) example versus a nested example? (Page 289, read paragraph directly below eqn. 13.9)
 
-6. Have you ever heard of 'demonic intrusion'?
+6. When we have multiple hyperparameters, why do we assume they are distributed as multivariate normal? Why not just assume normal on each hyperparameter and no covariance? Why make any assumptions about how the hyperparameters are related to one another? (p. 286; this goes along with the inverse-Wishart discussion.)
+
+7. Figure 13.3 on page 287: where do those 'uncertainty' lines come from?
+
+8. Section 13.5, page 289-290: The response variable of the pilots, 'success rates' is bounded [0,1] and yet we model it as a normal distribution. Aren't there serious problems with that?
+
+9. Have you ever heard of 'demonic intrusion'?
 
 #### Answered previously
 1) "Fixed effects can be viewed as a special case of random effects, in which the higher-level variance...is set to 0 or infinity." When/why would you set the variance to infinity (vs. 0)? (Ch 1, page 3)
