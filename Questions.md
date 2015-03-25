@@ -8,8 +8,9 @@
 
 4. See 2nd bullet on page 297 -- a little more detail please.
 
-5) How would means for the gamma and delta variables be modeled differently in this (crossed?) example versus a nested example? (Page 289, read paragraph directly below eqn. 13.9)
-6) Have you ever heard of 'demonic intrusion'?
+5. How would means for the gamma and delta variables be modeled differently in this (crossed?) example versus a nested example? (Page 289, read paragraph directly below eqn. 13.9)
+
+6. Have you ever heard of 'demonic intrusion'?
 
 #### Answered previously
 1) "Fixed effects can be viewed as a special case of random effects, in which the higher-level variance...is set to 0 or infinity." When/why would you set the variance to infinity (vs. 0)? (Ch 1, page 3)
