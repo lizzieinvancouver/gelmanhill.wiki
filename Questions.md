@@ -2,7 +2,7 @@
 ### Questions for 26 March onward
 1. Can we talk a little about the inverse-Wishart distribution and what one should know about it? (Pages 286+, Ch.13) 
 
-2. Can the rule of thumb of two SEs away from zero is probably significant with multilevel models such as the one in ex. 1 of Ch. 13 (page 298)? If so, can he point out in the R code how/where to see the right SE?
+2. Can the rule of thumb of two SEs away from zero is probably significant with multilevel models such as the one in ex. 1 of Ch. 13 (page 298)? If so, can he point out in the R code how/where to see the correct SE to use for each coefficient?
 
 3. Can we review ex. 2 of Ch. 13 (page 298)? Especially reviewing the two ways Margaret suggested for the mathematical notation? Can you calculate both or is one more accurate?
 
