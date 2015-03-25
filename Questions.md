@@ -1,13 +1,13 @@
-
-##Chapter 7
-1) Why is chisq dsitrbution used for simulating variance, and Beta is drawn from multivariate normal distribution? pg 143
-
-2) When is all the simulation "worth it" or necessary, vs. using the original model that you fit (i.e. pred function?
-3) Exercise 3: propagation of uncertainty (page 152). We were unsure how to properly simulate the data given the mean and SE (as opposed to the SD). 
-
-##Chapter 8
-
 ##Questions for Andrew
+# Questions for 26 March onward
+1) Can we talk a little about the inverse-Wishart distribution and what one should know about it? (Pages 286+, Ch. 
+2) Can the rule of thumb of two SEs away from zero is probably significant with multilevel models such as the one in ex. 1 of Ch. 13 (page 298)? If so, can he point out in the R code how/where to see the right SE?
+3) Can we review ex. 2 of Ch. 13 (page 298)? Especially reviewing the two ways Margaret suggested for the mathematical notation? Can you calculate both or is one more accurate?
+4) See 2nd bullet on page 297 -- a little more detail please.
+5) How would means for the gamma and delta variables be modeled differently in this (crossed?) example versus a nested example? (Page 289, read paragraph directly below eqn. 13.9)
+6) Have you ever heard of 'demonic intrusion'?
+
+# Answered previously
 1) "Fixed effects can be viewed as a special case of random effects, in which the higher-level variance...is set to 0 or infinity." When/why would you set the variance to infinity (vs. 0)? (Ch 1, page 3)
 He prefers the term: "
 2) Why is chisq distribution used for simulating variance, and Beta is drawn from multivariate normal distribution? pg 143
@@ -16,4 +16,10 @@ He prefers the term: "
 
 4) When should you pool data at one level versus include it explicitly in a model (e.g., Bolker's rule of thumb of when you have too few reps to estimate much)?
 
-5) Have you ever heard of 'demonic intrusion'?
+
+
+##Chapter 7
+1) Why is chisq dsitrbution used for simulating variance, and Beta is drawn from multivariate normal distribution? pg 143
+
+2) When is all the simulation "worth it" or necessary, vs. using the original model that you fit (i.e. pred function?
+3) Exercise 3: propagation of uncertainty (page 152). We were unsure how to properly simulate the data given the mean and SE (as opposed to the SD). 
