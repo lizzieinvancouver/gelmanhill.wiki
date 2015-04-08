@@ -1,4 +1,11 @@
 ##Questions for Andrew
+### Questions after March 26
+1. For Chapter 15, what was the take-home message?
+
+2. When you do the sort of analyses done in Chapter 15 -- try the model this way, do it that way, and see if the model structure matters -- how do you end up reporting results in a publication?
+
+3. If we have a predictor that is likely to inform the model, but we don't actually care about it, do we include it? Or is it just as useful to model the variance at the group level as a normal? (e.g. elevation affects growth of plants in plots, but I don't actually care about the variation caused by elevation; I'm more interested in the timing of growth as a function of my experimental treatment)
+
 ### Questions for 26 March onward
 1. Can we talk a little about the inverse-Wishart distribution and what one should know about it? (Pages 286+, Ch.13) 
 
