@@ -1,4 +1,9 @@
 ##Questions for Andrew
+
+Chapter 16
+
+Inverse-variance parameterization of normal distribution in Bugs vs. standard deviation in Stan, what is the implication of this?
+
 ### Questions after March 26
 1. For Chapter 15, what was the take-home message?
 
