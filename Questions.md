@@ -1,4 +1,23 @@
 ##Questions for Andrew
+Chapters 17 & 18 (4/16/2015)
+1) How do we/should we interpret "lp" in the output from stand?
+2) Tips for how to model/where to start with NAs in datasets?
+3) Page 393: can we think of the random effects terms in g/lmer models as "priors" in the same way they are described here? Or is there something different about the way "random effects" are estimated in Stan vs lmer that makes them different?
+4) "Multilevel inference if the hyperparameters were known"- I'm not exactly sure what is meant by "known"- that the group identities are known or that the actual values for group levels are known?
+5) This did not seem to affect the model fitting, but we keep getting the following warning message (for Stan model on pg 375-17.1_radon_correlation.stan- and others!). Should we be concerned?
+Iteration:   1 / 1000 [  0%]  (Warmup)
+
+Informational Message: The current Metropolis proposal is about to be rejected because of the following issue:
+stan::prob::multi_normal_log(N4stan5agrad3varE): Covariance matrix is not symmetric. Covariance matrix[1,2] is nan:0, but Covariance matrix[2,1] element is nan:0
+If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
+but if this warning occurs often then your model may be either severely ill-conditioned or misspecified.
+
+Informational Message: The current Metropolis proposal is about to be rejected because of the following issue:
+stan::prob::multi_normal_log(N4stan5agrad3varE): Covariance matrix is not symmetric. Covariance matrix[1,2] is -inf:0, but Covariance matrix[2,1] element is -inf:0
+If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
+but if this warning occurs often then your model may be either severely ill-conditioned or misspecified.
+
+
 
 Chapter 16
 
