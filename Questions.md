@@ -1,4 +1,4 @@
-##Questions for Andrew
+###Questions for Andrew
 Chapters 17 & 18 (4/16/2015)
 1) How do we/should we interpret "lp" in the output from stand?
 2) Tips for how to model/where to start with NAs in datasets?
@@ -11,12 +11,6 @@ Informational Message: The current Metropolis proposal is about to be rejected b
 stan::prob::multi_normal_log(N4stan5agrad3varE): Covariance matrix is not symmetric. Covariance matrix[1,2] is nan:0, but Covariance matrix[2,1] element is nan:0
 If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
 but if this warning occurs often then your model may be either severely ill-conditioned or misspecified.
-
-Informational Message: The current Metropolis proposal is about to be rejected because of the following issue:
-stan::prob::multi_normal_log(N4stan5agrad3varE): Covariance matrix is not symmetric. Covariance matrix[1,2] is -inf:0, but Covariance matrix[2,1] element is -inf:0
-If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
-but if this warning occurs often then your model may be either severely ill-conditioned or misspecified.
-
 
 
 Chapter 16
