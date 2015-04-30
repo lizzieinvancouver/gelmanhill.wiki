@@ -10,6 +10,14 @@
 
 **counterfactual**: see page 170, basically it's the opposite of what actually happened: if person A is assigned to the treatment then the counterfactual of person A is imagining them assigned to control.
 
+**unmodeled parameters**: also known as fixed effects, coefficients that do not vary by group (as in a 'group' you might put in as a random effect; have no distribution, effectively assuming their sigma is either infinity or zero
+
+**modeled parameters**: also known as random effects, coefficients that vary by group, come from a specified distribution (in lmer you assume this is a normal distribution)
+
+**hyperparameter** (according to Gelman & Hill): a couple options:
+(1) modeled parameters without group level subscripts (pg 258)
+(2) things that define parameters, such as mu and sigma, they always need a prior distribution
+
 ### random:
 
 CLM in the R pacakage **ordinal** notes: "This model is also known as the proportional odds model, a cumulative logit model, and an ordered logit model."
