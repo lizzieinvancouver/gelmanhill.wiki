@@ -15,8 +15,8 @@
 **modeled parameters**: also known as random effects, coefficients that vary by group, come from a specified distribution (in lmer you assume this is a normal distribution)
 
 **hyperparameter** (according to Gelman & Hill): a couple options:
-(1) modeled parameters without group level subscripts (pg 258)
-(2) things that define parameters, such as mu and sigma, they always need a prior distribution
+1. modeled parameters without group level subscripts (pg 258)
+2. things that define parameters, such as mu and sigma, they always need a prior distribution
 
 ### random:
 
