@@ -1,3 +1,9 @@
+###Questions about Stan
+
+1. How do you decide what goes in transformed parameter block versus model block? For example, see 17.1_radon_vary_inter_slope_finite.stan where the 1:N is in transformed parameters but I would have put it in the model block.
+
+2. Why are integers only allowed in arrays?
+
 ###Questions for Andrew
 Chapters 17 & 18 (4/16/2015)
 
