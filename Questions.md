@@ -5,6 +5,10 @@
 2. Why are integers only allowed in arrays?
 
 ###Questions for Andrew
+How to do average predictive comparisons in a multi-level model? We calculate the comparison for each part of the group (e.g., each village or each county) then how to aggregate, by amount of partial pooling, take the mean across all villages?
+
+Andrew says (16 Sep 2015): Any partial pooling in the model already comes into the model you will be working with (in the parameter estimates of your betas and alphas etc.) so you can just take the mean of all the villages (or average however you want).
+
 Chapters 17 & 18 (4/16/2015)
 
 1. How do we/should we interpret "lp" in the output from stand?
