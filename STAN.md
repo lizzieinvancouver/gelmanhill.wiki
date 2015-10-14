@@ -1,3 +1,9 @@
+# Pro tips
+
+## Where to include the priors? 
+1) In the model block. Good practice to specify the parameters of the priors via the data list, so the model itself doesn't have to be re-compiled just to change the priors.
+http://stats.stackexchange.com/questions/92915/where-do-i-declare-prior-parameters-in-stan
+
 # Suggestions from Ailene's email on 26 March 2015:
 
 ## I suggest the following links for getting going on stan:
