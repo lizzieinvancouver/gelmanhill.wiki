@@ -1,12 +1,12 @@
-Sept 14: Dan tree trait
-Sept 21: Lizzie OSPREE
-Sept 28: Reading
-Oct 5: Lizzie OSPREE or Sync
-Oct 12: Margaret NEON
-Oct 19: Reading
-Oct 26: Emily herbivory
-Nov 2: Ailene Multistate or metanalysis
-Nov 9: Reading
-Nov 16: Ongoing model
-Nove 30: Ongoing model
-Dec 7: Reading
+* Sept 14: Dan tree trait
+* Sept 21: Lizzie OSPREE
+* Sept 28: Reading
+* Oct 5: Lizzie OSPREE or Sync
+* Oct 12: Margaret NEON
+* Oct 19: Reading
+* Oct 26: Emily herbivory
+* Nov 2: Ailene Multistate or metanalysis
+* Nov 9: Reading
+* Nov 16: Ongoing model
+* Nove 30: Ongoing model
+* Dec 7: Reading
