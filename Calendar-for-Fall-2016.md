@@ -1,6 +1,6 @@
 * Sept 14: Dan tree trait
 * Sept 21: Lizzie OSPREE
-* Sept 28: Reading
+* Sept 28: Reading: For Rethinking, read intro and Chapters 1-2
 * Oct 5: Lizzie OSPREE or Sync
 * Oct 12: Margaret NEON
 * Oct 19: Reading
