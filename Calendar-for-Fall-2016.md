@@ -3,7 +3,7 @@
 * Sept 28: Reading: For Rethinking, read intro and Chapters 1-2; For Gelman & Hill, read preface and chapters 1-3.
 * Oct 5: Lizzie OSPREE or Sync
 * Oct 12: Margaret NEON
-* Oct 19: Reading
+* Oct 19: Reading: For Rethinking, read Chapter 3; For Gelman & Hill, read chapters 4-5.
 * Oct 26: Emily herbivory
 * Nov 2: Ailene Multistate or metanalysis
 * Nov 9: Reading
