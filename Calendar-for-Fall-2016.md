@@ -7,6 +7,9 @@
 * Oct 26: Emily herbivory
 * Nov 2: Ailene Multistate or metanalysis
 * Nov 9: Reading: For Rethinking, read Chapter 4; For Gelman & Hill, read chapters 6-8 (generalized models, fake data parts 1-2).
-* Nov 16: Ongoing model
+* Nov 16: A few things..
+1. Work through exercises: 
+* Chapter 6, #1 (Emily) and #8 (Nacho)
+
 * Nove 30: Margaret NEON
 * Dec 7: Reading
