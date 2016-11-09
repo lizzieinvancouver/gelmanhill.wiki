@@ -8,7 +8,9 @@
 * Nov 2: Ailene Multistate or metanalysis
 * Nov 9: Reading: For Rethinking, read Chapter 4; For Gelman & Hill, read chapters 6-8 (generalized models, fake data parts 1-2).
 * Nov 16: A few things..
+
 (1) Work through exercises: Chapter 6: #1 (Emily) and #8 (Nacho); Chapter 7: #1 (Cat) and # 4 (Caitlin); Chapter 8: #1 (Dan)
+
 (2) Nacho brings his work, Lizzie brings in her ordinal regression
 
 * Nove 30: Margaret NEON
