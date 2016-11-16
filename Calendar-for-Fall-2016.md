@@ -14,4 +14,13 @@
 (2) Nacho brings his work, Lizzie brings in her ordinal regression
 
 * Nove 30: Margaret NEON
-* Dec 7: Reading
+* Dec 7: Reading: Chapter 5 for Rethinking (aim to use code), chapters 9-10 for Gelman & Hill and....
+
+Work through exercises: Chapter 9: #1 and #10 - Cat; #2 and #11 - Dan; # 4 Nacho. Chapter 10: # 1 Emily; #2 Caitlin
+
+EXTRAS: That we still need to do:
+* Nacho brings his work
+* Lizzie brings in her ordinal regression
+* Lizzie discusses t distributions
+* How to do interactions in logit models
+* Review latent data transitions
