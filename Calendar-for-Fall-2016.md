@@ -18,6 +18,14 @@
 
 Work through exercises: Chapter 9: #1 and #10 - Cat; #2 and #11 - Dan; # 4 Nacho. Chapter 10: # 1 Emily; #2 Caitlin
 
+For Rethinking:
+
+Lizzie: Linear model with continuous predictor: model m5.3 and associated code (pages 125-126, which include plotting the posterior distributions estimates
+
+Ailene: Linear model with categorical predictor: model 5.15 and associated code (pages 153-155)
+
+
+
 EXTRAS: That we still need to do:
 * Nacho brings his work
 * Lizzie brings in her ordinal regression
