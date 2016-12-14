@@ -1,3 +1,7 @@
+### Questions from 14 December 2016
+1. We (Caitlin, Dan, and Cat) have some general questions about interactions. We were going over Question 9.11. When we included an interaction between pretest scores and encouragement, pretest scores were no longer significant. Prior to including the interaction, however, they were significant. Why is this? Which should we use? The R-squared values were within 0.01 of each other. 
+2. Question 10.2: We had general questions about reparameterization (pg.215) and how to use z for continuous rather than discrete data. 
+
 ###Questions about Stan
 
 1. How do you decide what goes in transformed parameter block versus model block? For example, see 17.1_radon_vary_inter_slope_finite.stan where the 1:N is in transformed parameters but I would have put it in the model block.
