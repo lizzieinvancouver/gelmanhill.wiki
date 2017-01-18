@@ -3,7 +3,7 @@
 ## Week to week:
 * 25 January: OSPREE models discussion, led by Ailene 
 * 1 February: Intro to coding in Stan (Lizzie)
-* 8 February: Reading discussion:
+* 8 February: Reading discussion of Rethinking (Chapter 6) and ....
 
 Gelman and Hill: Read chapters 11-12 and do questions ...
 
