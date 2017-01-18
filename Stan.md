@@ -16,7 +16,4 @@ http://stats.stackexchange.com/questions/92915/where-do-i-declare-prior-paramete
 
 [R bloggers link on STAN and World Cup](http://www.r-bloggers.com/stan-goes-to-the-world-cup/)
 
-[This one seems like overkill...](http://www.ling.uni-potsdam.de/~vasishth/pdfs/SorensenVasishthJMP.pdf)
-
-
 [45 minute lecture on Youtube](https://www.youtube.com/watch?v=xWQpEAyI5s8)
