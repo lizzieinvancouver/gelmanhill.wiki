@@ -1,0 +1,1 @@
+Same day and time and place! 10am on Wednesdays at HUH 142
