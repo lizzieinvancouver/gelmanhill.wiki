@@ -1,5 +1,7 @@
 ## Same day and time and place! 10am on Wednesdays at HUH 142
 
+And we aim to alternate reading weeks and model weeks
+
 ## Week to week:
 * 25 January: OSPREE models discussion, led by Ailene 
 * 1 February: Intro to coding in Stan (Lizzie)
