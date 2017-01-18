@@ -9,7 +9,7 @@ Gelman and Hill: Read chapters 11-12 and do questions ...
 
 11.1 & 11.3 - Caitlin
 
-11.4 and 12.1 - Cat
+11.4 and 12.2 - Cat
 
 12.4 - Nacho
 
