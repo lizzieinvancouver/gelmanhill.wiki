@@ -7,7 +7,7 @@ http://stats.stackexchange.com/questions/92915/where-do-i-declare-prior-paramete
 # Suggestions from Ailene's email on 26 March 2015:
 
 ## I suggest the following links for getting going on stan:
-1) [Quick Start](http://mc-stan.org/rstan.html) : i have or plan to read/skim the quick start guide, manual, and vignette. there are also example models and source code posted there that should be useful!
+1) [Quick Start](https://github.com/stan-dev/rstan/wiki/RStan-Getting-Started) : i have or plan to read/skim the quick start guide, manual, and vignette. there are also example models and source code posted there that should be useful!
 
 2) [Gelman & Hill code](https://github.com/stan-dev/example-models) I already sent this out, but the has code for all of gelman and hill, so it is really useful!
 
