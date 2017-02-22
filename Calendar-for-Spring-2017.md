@@ -19,6 +19,28 @@ Gelman and Hill: Read chapters 11-12 and do questions ...
 
 12.9 - Dan
 
-* 15 February - TBD
+22 February: Still on Chapter 12
+
+1 March: Read Chapter 13 of Gelman & Hill, everyone should try problems #2 and # 5 at the end of Chapter 12; For those reading Rethinking, read Chapter 7.
+
+8 March - Ailene?
+
+15 March - Ailene?
+
+22 March - plan for Bob next week
+
+29 March - Bob Carpenter!!!!
+
+5 April - Margaret? (can do 22 March or anytime April/May)
+
+12 April
+
+19 April 
+
+26 April  ...
+
+
+
+
 
 
