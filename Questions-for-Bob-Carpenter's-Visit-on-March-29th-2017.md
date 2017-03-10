@@ -5,3 +5,5 @@ Questions for Bob:
 2. Discrete parameters in Stan?
 
 3. Ian's model that cannot run in Stan.
+
+4. Why the change to =? When so I need to switch over all my code?
