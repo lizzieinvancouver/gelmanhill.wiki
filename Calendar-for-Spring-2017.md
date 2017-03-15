@@ -25,19 +25,19 @@ Gelman and Hill: Read chapters 11-12 and do questions ...
 
 8 March - Question 13.5 and notation/Stan with Lizzie
 
-15 March - Ailene's model and read Chapter 14 from Gelman and Hill, do question 3; for Rethinking readers, read Chapter 8!
+15 March - Ian and read Chapter 14 from Gelman and Hill, do question 3; for Rethinking readers, read Chapter 8!
 
-22 March - Ian or GelmanHill & plan for Bob next week
+22 March -  GelmanHill Chapters 14-15 questions and Q3 from 14 (see last week) & plan for Bob next week
 
 29 March - Bob Carpenter!!!!
 
-5 April - Gelman & Hill
+5 April - Nacho? And Gelman & Hill
 
 12 April - Margaret? (can do 22 March or anytime April/May)
 
-19 April 
+19 April - Gelman & Hill
 
-26 April  ...
+26 April - Ailene's model?
 
 
 
