@@ -1,8 +1,8 @@
 Questions for Bob:
 
-1. What about the inverse wishart (page 284 in Gelman Hill)?
+1. What is the preferred way of implementing priors for random effects? What about the (scaled) inverse Wishart (page 284 in Gelman Hill)?
 
-2. Discrete RV in Stan? (Ian's model)
+2. Why are there no discrete parameters in Stan? How general is the strategy of marginalizing out these parameters in occupancy models (like Ian's model)?
 
 4. Why the change to =? When do I need to switch over all my code?
 
