@@ -10,5 +10,7 @@ Questions for Bob: 3 big topics: priors, discrete parameters, divergent transiti
 
 6. How to decide on warm-up? Can it ever help with divergent transitions? If not, what does it help with?
 
+7. Why doesn't the multicore option run on my R gui?
+
 
 
