@@ -12,5 +12,7 @@ Questions for Bob: 3 big topics: priors, discrete parameters, divergent transiti
 
 7. Why doesn't the multicore option run on my R gui?
 
+8. How to handle two linked models in one set of code? For example, Heather has temp change (a big model in and of itself) compared to synchrony change and wants to compare the two.
+
 
 
