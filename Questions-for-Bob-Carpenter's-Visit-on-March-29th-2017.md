@@ -6,11 +6,19 @@ They are now using LKJ distribution (which no one else is using, developed by Be
 
 No need to use inverse Wishart. 
 
-See paper by Ben Goodrich which is mentioned on Andrew's blog (but was not published). 
+See paper by Ben Goodrich which is mentioned on Andrew's blog (but was not published).... and Lizzie cannot find it quickly.
+
+What are the 2-3 different ways to check the result of hyperpriors? asks Ian. Bob says they use LKJ all the time now, but you can control it to less or more correlation. You can try cross-validation or LOO to check your priors, or use your scientific inferences. But Bob doesn't know what general statistical thinking is, he thinks they are still stuck with non-informative priors. 
+
+Never use diffuse gamma priors! They pull parameters way out. 
 
 2. Why are there no discrete parameters in Stan? How general is the strategy of marginalizing out these parameters in occupancy models (like Ian's model)?
 
+
+
 4. Why the change to =? When do I need to switch over all my code?
+
+Not sure, maybe in a year when Stan 3 comes out.
 
 5. Worry about divergent transitions ... say I have fake data that returns the correct parameter values but has just a few divergent transitions. Do I still need to worry a lot?
 
