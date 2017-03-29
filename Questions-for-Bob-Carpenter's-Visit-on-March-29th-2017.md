@@ -12,6 +12,10 @@ What are the 2-3 different ways to check the result of hyperpriors? asks Ian. Bo
 
 Never use diffuse gamma priors! They pull parameters way out. 
 
+Side question: How many group units is too few? Three? Bob says yes, three is too few -- not for the math but the posterior does not add much information usually.
+
+Side question: What is happening in lme4? You cannot do max likelihood. You have to marginalize out the low level parameters (e.g., regression coefficients, while high level would be population estimates) and get the maximum marginal likelihood (which is also called 'empirical Bayes'). So you fix the high level parameter with this maximum marginal likelihood, then maximize the likelihood with the low level parameters. 
+
 2. Why are there no discrete parameters in Stan? How general is the strategy of marginalizing out these parameters in occupancy models (like Ian's model)?
 
 
