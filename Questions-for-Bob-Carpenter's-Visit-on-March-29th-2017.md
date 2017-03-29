@@ -40,5 +40,5 @@ AdaptDelta -- Acceptance rate related to how close do you want to be to Hamilton
 
 8. How to handle two linked models in one set of code? For example, Heather has temp change (a big model in and of itself) compared to synchrony change and wants to compare the two.
 
-
+Notes: Stan works better with unit-scaled parameters. 
 
