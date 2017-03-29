@@ -32,6 +32,10 @@ No! If you only have a few and your fake data REALLY is captured by the model yo
 
 6. How to decide on warm-up? Can it ever help with divergent transitions? If not, what does it help with?
 
+Two things are being estimated: Step size and mass matrix (mass matrix is just like in physics), which helps it learn the scale of all the parameters. Has to find the typical step and has to wander around enough to find the covariance matrix. 
+
+AdaptDelta -- Acceptance rate related to how close do you want to be to Hamiltonian?
+
 7. Why doesn't the multicore option run on my R gui?
 
 8. How to handle two linked models in one set of code? For example, Heather has temp change (a big model in and of itself) compared to synchrony change and wants to compare the two.
