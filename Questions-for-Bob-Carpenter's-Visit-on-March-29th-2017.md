@@ -16,9 +16,9 @@ Side question: How many group units is too few? Three? Bob says yes, three is to
 
 Side question: What is happening in lme4? You cannot do max likelihood. You have to marginalize out the low level parameters (e.g., regression coefficients, while high level would be population estimates) and get the maximum marginal likelihood (which is also called 'empirical Bayes'). So you fix the high level parameter with this maximum marginal likelihood, then maximize the likelihood with the low level parameters. 
 
-2. Why are there no discrete parameters in Stan? How general is the strategy of marginalizing out these parameters in occupancy models (like Ian's model)?
+2. Why are there no discrete parameters in Stan? How general is the strategy of marginalizing out these parameters in occupancy models (like Ian's model)? ... Hidden Markov Models. 
 
-
+This is not a problem in Stan! "We crush these models. It just requires you to do some math first." BUGS and JAGS have problems because the discrete states get locked in. You need to marginalize out latent states in a model to do them in Stan. These marginalizations were done for many of these models in the 80s before we had better computers. 
 
 4. Why the change to =? When do I need to switch over all my code?
 
