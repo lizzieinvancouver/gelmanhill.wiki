@@ -20,11 +20,15 @@ Side question: What is happening in lme4? You cannot do max likelihood. You have
 
 This is not a problem in Stan! "We crush these models. It just requires you to do some math first." BUGS and JAGS have problems because the discrete states get locked in. You need to marginalize out latent states in a model to do them in Stan. These marginalizations were done for many of these models in the 80s before we had better computers. 
 
+Look up latent discrete parameters in Stan manual.
+
 4. Why the change to =? When do I need to switch over all my code?
 
 Not sure, maybe in a year when Stan 3 comes out.
 
 5. Worry about divergent transitions ... say I have fake data that returns the correct parameter values but has just a few divergent transitions. Do I still need to worry a lot?
+
+No! If you only have a few and your fake data REALLY is captured by the model you are probably okay (but don't tell Michael he said this).
 
 6. How to decide on warm-up? Can it ever help with divergent transitions? If not, what does it help with?
 
