@@ -33,9 +33,9 @@ Gelman and Hill: Read chapters 11-12 and do questions ...
 
 5 April - Nacho? And Gelman & Hill
 
-12 April - Margaret? (can do 22 March or anytime April/May)
+12 April - Nacho! PGLS models
 
-19 April - Gelman & Hill
+19 April - Margaret (can do 22 March or anytime April/May)
 
 26 April - Ailene's model?
 
