@@ -31,7 +31,7 @@ Gelman and Hill: Read chapters 11-12 and do questions ...
 
 29 March - Bob Carpenter!!!!
 
-5 April - Nacho? And Gelman & Hill
+5 April - What is marginaliztion? Non-centered parameterizations with Lizzie
 
 12 April - Nacho! PGLS models
 
